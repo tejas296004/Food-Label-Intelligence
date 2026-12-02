@@ -1,0 +1,11 @@
+step,rows
+0. raw sample,7485
+1. allergens_tags known,7420
+3a. dropped (non_english_words),22
+3a. dropped (non_ascii),20
+3a. English ingredient text kept,7378
+3b. ingredient text not empty after cleaning,7335
+3c. duplicate ingredient texts removed,6470
+4. rows usable for NOVA model,5600
+5. rows usable for nutrition grade model,1896
+6. Indian products in clean set,6470

@@ -1,0 +1,28 @@
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# All parquet datasets
+*.parquet
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db

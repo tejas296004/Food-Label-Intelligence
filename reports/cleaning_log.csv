@@ -1,0 +1,9 @@
+step,rows
+0. raw sample,150000
+1. allergens_tags known,149651
+3a. English-looking ingredient text,120459
+3b. ingredient text not empty after cleaning,120459
+3c. duplicate ingredient texts removed,109655
+4. rows usable for NOVA model,102653
+5. rows usable for nutrition grade model,60843
+6. Indian products in clean set,1346

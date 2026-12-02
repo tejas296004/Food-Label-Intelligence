@@ -1,0 +1,20 @@
+{
+  "sklearn_version": "1.9.1",
+  "fast_mode": true,
+  "allergen": {
+    "model": "LogReg (tuned)",
+    "micro_f1": 0.9105,
+    "macro_f1": 0.8136,
+    "macro_recall": 0.8371,
+    "macro_precision": 0.7938
+  },
+  "nova": {
+    "model": "Linear SVM",
+    "accuracy": 0.9456,
+    "macro_f1": 0.8049
+  },
+  "grade": {
+    "accuracy": 0.8678,
+    "macro_f1": 0.8331
+  }
+}

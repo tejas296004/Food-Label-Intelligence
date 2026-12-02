@@ -1,0 +1,16 @@
+pandas
+numpy
+pyarrow
+scipy
+scikit-learn
+xgboost
+lightgbm
+joblib
+matplotlib
+seaborn
+jinja2
+duckdb
+opencv-python
+easyocr
+streamlit
+ipykernel
